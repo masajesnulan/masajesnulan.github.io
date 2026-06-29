@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masajes Nülan - Tu momento de calma</title>
+  <meta name="description" content="Masajes Nülan en Pucón. Descubre un espacio de bienestar y relajación profunda. Ofrecemos masajes de relajación, descontracturantes, drenaje linfático y maderoterapia en consulta y a domicilio.">
+  <meta name="keywords" content="masajes pucon, masoterapia pucon, drenaje linfatico pucon, maderoterapia pucon, relajacion pucon, bienestar, masajes nulan">
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Masajes Nülan - Tu momento de calma">
+  <meta property="og:description" content="Tratamientos personalizados en Pucón diseñados para armonizar tu cuerpo y restaurar tu paz interior. Servicios presenciales y a domicilio.">
+  <meta property="og:image" content="assets/salon1.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="precios-servicios.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><img src="assets/logo.png" alt="Masajes Nülan" class="logo-img"></a>
+      <nav class="nav-links" id="nav-menu">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="beneficios.html">Beneficios</a>
+        <a href="giftcard.html">Gift Cards</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <a href="https://wa.me/56940415858" target="_blank" class="btn btn-primary btn-header" style="padding: 0.6rem 1.5rem; font-size: 0.8rem;">Reservar Cita</a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (SCROLL-DRIVEN) -->
+    <section class="hero-scroll-container" id="hero-sec">
+      <div class="hero-sticky-wrapper">
+        <video id="hero-video" class="hero-video-bg" autoplay loop muted playsinline>
+          <source src="assets/cuello.webm" type="video/webm">
+          Tu navegador no soporta reproducción de video.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up" id="hero-text-block">
+          <span class="italic-subtitle">Un momento para ti</span>
+          <h1>Tu bienestar, mi propósito.</h1>
+          <p>Cada masaje es una invitación a relajarte, soltar tensiones y reconectar con tu cuerpo de forma profunda y consciente.</p>
+          <a href="https://wa.me/56940415858" target="_blank" class="btn btn-primary">Agendar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL BLOCK ("SERVICIO") -->
+    <section class="section editorial-block">
+      <div class="container">
+        <span class="italic-subtitle">Un espacio de sanación y autocuidado</span>
+        <h2 class="serif-font">Tratamientos personalizados diseñados para armonizar tu cuerpo y restaurar tu paz interior.</h2>
+        <p class="text-editorial">
+          En Masajes Nülan entendemos que cada cuerpo cuenta una historia diferente. Mediante técnicas manuales integrativas, maderoterapia y drenaje linfático, te acompaño a liberar el estrés acumulado, desintoxicar tu organismo y revitalizar tu energía natural en un ambiente de absoluta serenidad.
+        </p>
+        <div style="margin-top: var(--space-md);">
+          <a href="servicios.html" class="btn btn-secondary">Explorar Servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED TREATMENTS PREVIEW -->
+    <section class="section" style="background-color: var(--bg-card);">
+      <div class="container">
+        <div class="flex-between" style="margin-bottom: var(--space-lg); flex-wrap: wrap; gap: var(--space-sm);">
+          <div>
+            <span class="label-caps">Nuestra Selección</span>
+            <h2 style="margin-top: 8px;">Tratamientos Destacados</h2>
+          </div>
+          <a href="servicios.html" class="label-caps" style="border-bottom: 1px solid var(--primary); padding-bottom: 2px;">Ver todos los servicios &rarr;</a>
+        </div>
+
+        <div class="grid-3" id="featured-treatments-container">
+          <!-- Dynamic featured treatments load here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCENT DETAIL BENTO GRID -->
+    <section class="section">
+      <div class="container">
+        <div style="margin-bottom: var(--space-md);">
+          <span class="label-caps">Por qué elegirnos</span>
+          <h2 style="margin-top: 8px;">Técnicas Naturales, Resultados Visibles.</h2>
+        </div>
+        <div class="bento-grid">
+          <!-- Item 1: Intro (Grande) -->
+          <div class="bento-item col-2 bg-dark">
+            <h3 class="bento-title" style="font-size: 1.8rem; margin-bottom: var(--space-sm);">Un enfoque integral de sanación</h3>
+            <p class="bento-desc" style="font-size: 1.05rem;">
+              En Masajes Nülan combinamos maniobras tradicionales con maderoterapia y drenaje linfático. Cada sesión está diseñada para escuchar a tu cuerpo, soltar contracturas musculares y liberar el estrés de forma natural y duradera.
+            </p>
+            <div style="margin-top: var(--space-md);">
+              <a href="beneficios.html" class="btn btn-white" style="padding: 0.6rem 1.5rem; font-size: 0.8rem;">Conocer Beneficios</a>
+            </div>
+          </div>
+          
+          <!-- Item 2: Imagen Alta -->
+          <div class="bento-item row-2" style="padding: 0;">
+            <img src="assets/salon2.webp" alt="Técnicas de Masaje Relajante">
+          </div>
+
+          <!-- Item 3: Salud Muscular -->
+          <div class="bento-item">
+            <span class="bento-icon">🌿</span>
+            <h4 class="bento-title">Salud Muscular</h4>
+            <p class="bento-desc">Reduce el estrés y relaja de forma natural el sistema nervioso central.</p>
+          </div>
+
+          <!-- Item 4: Desintoxicación -->
+          <div class="bento-item">
+            <span class="bento-icon">💧</span>
+            <h4 class="bento-title">Drenaje Linfático</h4>
+            <p class="bento-desc">Favorece activamente la eliminación de toxinas y mejora la circulación sanguínea.</p>
+          </div>
+
+          <!-- Item 5: Cuidado de la Piel -->
+          <div class="bento-item">
+            <span class="bento-icon">✨</span>
+            <h4 class="bento-title">Piel Radiante</h4>
+            <p class="bento-desc">Mejora sustancialmente la firmeza, elasticidad y textura de tu piel.</p>
+          </div>
+
+          <!-- Item 6: Certificación -->
+          <div class="bento-item bg-dark">
+            <span class="bento-icon">🎓</span>
+            <h4 class="bento-title">Confianza</h4>
+            <p class="bento-desc">Tratamientos llevados a cabo por una masoterapeuta profesional certificada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="section" style="background-color: var(--bg-card); overflow: hidden;">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: var(--space-lg);">
+          <span class="label-caps">Testimonios</span>
+          <h2 style="margin-top: 8px;">La experiencia de nuestros clientes</h2>
+        </div>
+        
+        <div class="grid-3">
+          <!-- Testimonio 1 -->
+          <div class="card" style="padding: var(--space-md); justify-content: space-between; border-radius: var(--radius-lg); background-color: #ffffff;">
+            <p style="font-style: italic; color: var(--text-primary); font-size: 1rem; line-height: 1.7; margin-bottom: var(--space-sm);">
+              "El ambiente es de paz absoluta y las manos de Camila tienen un don único. Fui por un dolor lumbar severo y salí completamente renovada y ligera. Recomiendo a ojos cerrados el masaje mixto."
+            </p>
+            <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--primary); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 0.9rem;">
+                AM
+              </div>
+              <div>
+                <h4 style="font-family: var(--font-sans); font-size: 0.95rem; font-weight: 600; margin: 0;">Andrea Muñoz</h4>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Pucón</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonio 2 -->
+          <div class="card" style="padding: var(--space-md); justify-content: space-between; border-radius: var(--radius-lg); background-color: #ffffff;">
+            <p style="font-style: italic; color: var(--text-primary); font-size: 1rem; line-height: 1.7; margin-bottom: var(--space-sm);">
+              "El servicio a domicilio es una maravilla. Camila trae todo lo necesario para transformar el salón en un auténtico spa: música, aceites templados y una camilla súper cómoda. El drenaje linfático postparto me ayudó muchísimo."
+            </p>
+            <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--accent); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 0.9rem;">
+                VS
+              </div>
+              <div>
+                <h4 style="font-family: var(--font-sans); font-size: 0.95rem; font-weight: 600; margin: 0;">Valeria Silva</h4>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Villarrica</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonio 3 -->
+          <div class="card" style="padding: var(--space-md); justify-content: space-between; border-radius: var(--radius-lg); background-color: #ffffff;">
+            <p style="font-style: italic; color: var(--text-primary); font-size: 1rem; line-height: 1.7; margin-bottom: var(--space-sm);">
+              "Tomo sesiones regulares descontracturantes por mi entrenamiento y trabajo de oficina. Es increíble cómo se nota la diferencia en la flexibilidad y el alivio de tensiones. Una profesional sumamente certificada."
+            </p>
+            <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--primary-light); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 0.9rem;">
+                JP
+              </div>
+              <div>
+                <h4 style="font-family: var(--font-sans); font-size: 0.95rem; font-weight: 600; margin: 0;">Juan Pablo</h4>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Pucón</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFT CARD BANNER -->
+    <section class="section bg-olive-tint" style="text-align: center;">
+      <div class="container">
+        <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: var(--space-md);">
+          <span class="label-caps" style="color: rgba(255,255,255,0.85);">El Regalo Perfecto</span>
+          <h2>Regalá Bienestar, Regalá Nülan.</h2>
+          <p class="text-editorial" style="margin: 0 auto;">
+            Porque esa persona especial merece más que un obsequio material... merece un momento sagrado para desconectar y volver a sí misma.
+          </p>
+          <div style="margin-top: var(--space-sm);">
+            <a href="giftcard.html" class="btn btn-white">Comprar Gift Card</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>MASAJES NÜLAN</h2>
+          <p>Tu cuerpo merece cuidado. Tu mente, descanso. Tu alma, calma. Un espacio dedicado al bienestar integral.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="beneficios.html">Beneficios</a></li>
+            <li><a href="giftcard.html">Gift Cards</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Contacto & Redes</h3>
+          <ul>
+            <li><a href="https://wa.me/56940415858" target="_blank">WhatsApp: +56 9 4041 5858</a></li>
+            <li><a href="https://instagram.com/" target="_blank">Instagram</a></li>
+            <li style="margin-top: 1.5rem; font-size: 0.85rem; color: rgba(255,255,255,0.6);">
+              Camila del Rosario Figueroa G.<br>Masoterapeuta Certificada
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Masajes Nülan. Todos los derechos reservados.</p>
+        <p>Diseño Premium Soft Minimalism</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
